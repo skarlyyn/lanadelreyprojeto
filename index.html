@@ -1,0 +1,172 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>Lana Del Rey</title>
+    <link href="https://cdnjs.cloudflare.com/ajax/libs/bootstrap/5.3.3/css/bootstrap.min.css" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/bootstrap-icons/1.11.3/font/bootstrap-icons.min.css">
+    <link rel="stylesheet" href="styles.css">
+    <link href="https://fonts.googleapis.com/css2?family=Black+Ops+One&display=swap" rel="stylesheet">
+    <style>
+        body, h1, h2, h3, h4, h5, h6, p, a, button, label {
+            font-family: 'Black Ops One', sans-serif !important;
+        }
+            /* Estilo dark vintage inspirado em Lana Del Rey */
+        body {
+            background-color: #000 !important;
+            color: #fff !important;
+            letter-spacing: 0.5px;
+        }
+
+        img {
+            filter: grayscale(100%) contrast(1.2) brightness(0.9);
+        }
+
+        .rounded-3, .rounded-4, .rounded-circle {
+            border: 1px solid rgba(255,255,255,0.2);
+        }
+
+        header, footer, .bg-black {
+            background-color: #000 !important;
+        }
+
+        a, .nav-link {
+            text-shadow:none;
+        }
+
+        h1, h2, h3, h4 {
+            text-shadow:none;
+        }
+
+        .btn-outline-light {
+            border-width: 2px;
+            border-radius: 50px;
+            padding: 10px 25px;
+            text-transform: uppercase;
+            transition: 0.3s ease-in-out;
+        }
+
+        .btn-outline-light:hover {
+            background-color: rgba(255,255,255,0.15) !important;
+            transform: scale(1.05);
+        }
+
+        /* Glow suave nas imagens ao passar o mouse */
+        img:hover {
+            filter: grayscale(60%) brightness(1) drop-shadow(0 0 10px rgba(255,255,255,0.3));
+            transition: 0.4s;
+        }
+    </style>
+</head>
+<body class="bg-dark text-white">
+    <header class="p-5 bg-black">
+        <nav class="container d-flex justify-content-between align-items-center">
+            <img src="img/projetoimglogo-lana2.png" class="nav-img" alt="Logo Lana Del Rey" width="180">
+            
+            <ul class="nav mt-5">
+                <li class="nav-item"><a class="nav-link text-white" href="#inicio">Início</a></li>
+                <li class="nav-item"><a class="nav-link text-white" href="#galeria">Galeria</a></li>
+                <li class="nav-item"><a class="nav-link text-white" href="#contato">Contato</a></li>
+            </ul>
+            <div id="acessibilidade" class="menu-acessibilidade"> 
+                <button id="botao-acessibilidade" class="btn btn-light fw-bold rotacao-botao" aria-expanded="false">Acessibilidade</button>
+                <div id="opcoes-acessibilidade" class="opcoes-acessibilidade apresenta-lista">
+                    <button id="aumentar-fonte" class="btn btn-light fw-bold">A+</button>
+                    <button id="diminuir-fonte" class="btn btn-light fw-bold">A-</button>
+                    <button id="alterna-contraste" class="btn btn-light fw-bold"><i class="bi bi-shadows"></i></button>   
+                </div>
+            </div>
+        </nav>
+    </header>
+
+    <main class="container my-5">
+        <section id="inicio" class="my-5">
+            <div class="d-flex justify-content-between align-items-center">
+                <div class="esquerda-conteudo">
+                    <h1 class="display-4 fst-italic fw-bold text-white">Bem-vindo ao universo de</h1>
+                    <h1 class="display-3 fw-bold text-white">Lana Del Rey</h1>
+                    <a href="#sobre" class="btn btn-outline-light btn-lg fw-semibold">Conhecer</a>
+                </div>
+                <img src="img/Lana_Del_Rey_@_Grammy_Museum_10_13_2019_(49311727037).jpg" alt="Lana Del Rey" class="img-fluid rounded-3" width="300">
+            </div>
+        </section>
+
+        <section id="sobre" class="my-5">
+            <div class="container d-flex align-items-center">
+                <div class="col-4 d-flex justify-content-center">
+                    <img src="img/imglana1.jpg" class="rounded-circle img-fluid">
+                </div>
+                <div class="col-7">
+                    <h2 class="text-white">Quem é Lana Del Rey?</h2>
+                    <p class="p-2">Lana Del Rey é uma cantora, compositora e poetisa americana conhecida por seu estilo cinematográfico, melancólico e nostálgico. Suas músicas misturam pop alternativo, dream pop e elementos retrô que criam uma estética única e profundamente emocional.</p>
+                </div>
+            </div>
+        </section>
+
+<section id="Galeria" style="background-color:#000 !important;">
+
+            <h2 class="text-center pt-5 text-white">Galeria</h2>
+            <div class="container p-3 mt-3 bg-black rounded-4">
+                <div class="row justify-content-md-center">
+                    <div class="col-md-4">
+                        <img src="img/Lana_Del_Rey_@_Grammy_Museum_10_13_2019_(49311725777).jpg" class="img-fluid rounded-4" loading="lazy">
+                    </div>
+                    <div class="col-md-4">
+                        <img src="img/Lana_Del_Rey_@_Grammy_Museum_10_13_2019_(49311725067).jpg" class="img-fluid rounded-4" loading="lazy">
+                    </div>
+                </div>
+                <div class="row mt-4 justify-content-md-center">
+                    <div class="col-md-4">
+                        <img src="img/Lana_Del_Rey_@_Grammy_Museum_10_13_2019_(49311724592).jpg" class="img-fluid rounded-4" loading="lazy">
+                    </div>
+                    <div class="col-md-4">
+                        <img src="img/Lana_Del_Rey_@_Grammy_Museum_10_13_2019_(49311023203)_(2).jpg" class="img-fluid rounded-4" loading="lazy">
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <section id="contato">
+            <div class="container p-5 d-flex justify-content-center">
+                <div class="col-md-8 col-lg-10 rounded-5 p-4 bg-black">
+                    <h2 class="mb-3 text-white">Entre em contato</h2>
+                    <form>
+                        <div class="form-group mb-3">
+                            <label for="nome" class="text-white">Nome</label>
+                            <input type="text" id="nome" name="nome" class="form-control rounded-3 mt-1" placeholder="Digite seu nome completo">
+                        </div>
+                        <div class="form-group mb-3">
+                            <label for="email" class="text-white">Email</label>
+                            <input type="email" id="email" name="email" class="form-control rounded-3 mt-1" placeholder="Digite seu email">
+                        </div>
+                        <div class="form-group mb-3">
+                            <label for="mensagem" class="text-white">Mensagem</label>
+                            <textarea id="mensagem" name="mensagem" class="form-control rounded-4 mt-2" rows="4" placeholder="Escreva sua mensagem"></textarea>
+                        </div>
+                        <div class="d-grid gap-2">
+                            <button type="submit" class="btn btn-outline-light btn-lg rounded-pill">Enviar mensagem</button>
+                        </div>
+                    </form>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <footer class="text-center p-3 bg-black fst-italic text-white">
+        <p>Acesse nossas redes:</p>
+        <i class="bi bi-whatsapp"></i>
+        <i class="bi bi-instagram"></i>
+        <i class="bi bi-tiktok"></i>
+        <p class="mt-3">Desenvolvido por Carlin.</p>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>
+<style>
+h1, h2, h3, h4, h5, h6, p, a {
+    color: #fff !important;
+    text-shadow: none !important;
+    -webkit-text-stroke: 0 !important;
+}
